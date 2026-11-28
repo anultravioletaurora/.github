@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Taste Like Venom | GUNSHIP | UNICORN |
-| Blood in Your Eyes | Tove Lo | Blood in Your Eyes |
-| Bitter Sweet Symphony | Deco | Bitter Sweet Symphony |
-| My Head & My Heart (Claptone remix) | Ava Max | My Head and My Heart (Claptone remix) |
-| Disco at the Strip Club | Rêve | Saturn Return |
+| Baby Don't Hurt Me | David Guetta, Anne-Marie, Coi Leray | SUPER UNHEALTHY (VOICENOTE EDITION) |
+| Virtual Insanity | Jamiroquai | Travelling Without Moving |
+| Everybody Wants to Rule the World | Lettuce | Everybody Wants to Rule the World |
+| BOYS AIN’T SHIT | INJI | SUPERLAME |
+| BOYS AIN’T SHIT | INJI | SUPERLAME |
 
-_Updated 2026-11-28 12:13 UTC_
+_Updated 2026-11-28 18:11 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
