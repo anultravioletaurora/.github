@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Baby Don't Hurt Me | David Guetta, Anne-Marie, Coi Leray | SUPER UNHEALTHY (VOICENOTE EDITION) |
-| Virtual Insanity | Jamiroquai | Travelling Without Moving |
-| Everybody Wants to Rule the World | Lettuce | Everybody Wants to Rule the World |
-| BOYS AIN’T SHIT | INJI | SUPERLAME |
-| BOYS AIN’T SHIT | INJI | SUPERLAME |
+| NICE TO MEET YA | INJI feat. Flyana Boss | WE GOOD |
+| I Ran (So Far Away) | The Beaches | I Ran (So Far Away) |
+| Blood in Your Eyes | Tove Lo | Blood in Your Eyes |
+| MADELINE | INJI | LFG |
+| My Head & My Heart | Ava Max | Heaven & Hell |
 
-_Updated 2026-11-28 18:11 UTC_
+_Updated 2026-11-29 00:31 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
