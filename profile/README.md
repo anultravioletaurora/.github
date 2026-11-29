@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
+| Disco at the Strip Club | Rêve | Saturn Return |
+| Number One Fan | MUNA | Saves the World |
+| Disco at the Strip Club | Rêve | Saturn Return |
+| Around the World (La La La La La) | ATC | Planet Pop |
 | NICE TO MEET YA | INJI feat. Flyana Boss | WE GOOD |
-| I Ran (So Far Away) | The Beaches | I Ran (So Far Away) |
-| Blood in Your Eyes | Tove Lo | Blood in Your Eyes |
-| MADELINE | INJI | LFG |
-| My Head & My Heart | Ava Max | Heaven & Hell |
 
-_Updated 2026-11-29 00:31 UTC_
+_Updated 2026-11-29 06:17 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
