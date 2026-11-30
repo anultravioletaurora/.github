@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
+| In My Room | Gorgeous War |  |
 | Disco at the Strip Club | Rêve | Saturn Return |
 | Disco at the Strip Club | Rêve | Saturn Return |
 | Number One Fan | MUNA | Saves the World |
 | Disco at the Strip Club | Rêve | Saturn Return |
-| Around the World (La La La La La) | ATC | Planet Pop |
 
-_Updated 2026-11-30 06:26 UTC_
+_Updated 2026-11-30 12:15 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
