@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
+| Run Away With Me | Carly Rae Jepsen | E•MO•TION |
+| NICE TO MEET YA | INJI feat. Flyana Boss | WE GOOD |
 | Nie vergessen (Alternative Remix) | Glasperlenspiel | Nie vergessen |
 | Blood in Your Eyes | Tove Lo | Blood in Your Eyes |
-| This Love | Maroon 5 | Songs About Jane |
-| Disco at the Strip Club | Rêve | Saturn Return |
-| Disco at the Strip Club | Rêve | Saturn Return |
+| Fire | Sarah Engels | Fire |
 
-_Updated 2026-12-01 12:21 UTC_
+_Updated 2026-12-01 18:17 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
