@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Nie vergessen (Alternative Remix) | Glasperlenspiel | Nie vergessen |
-| Blood in Your Eyes | Tove Lo | Blood in Your Eyes |
-| Mistake No. 2 | ATC | Planet Pop |
-| Until | ATC | Planet Pop |
-| Thinking of You | ATC | Planet Pop |
+| Drop Dead Gorgeous | Princess Nokia | Blue Velvet |
+| Around the World (La La La La La) | ATC | Planet Pop |
+| Baby Don't Hurt Me | David Guetta, Anne-Marie, Coi Leray | SUPER UNHEALTHY (VOICENOTE EDITION) |
+| Get Outta My Way | Kylie Minogue | Aphrodite |
+| Run Away With Me | Carly Rae Jepsen | E•MO•TION |
 
-_Updated 2026-12-02 00:35 UTC_
+_Updated 2026-12-02 06:24 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
