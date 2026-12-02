@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Run Away With Me | Carly Rae Jepsen | E•MO•TION |
-| NICE TO MEET YA | INJI feat. Flyana Boss | WE GOOD |
 | Nie vergessen (Alternative Remix) | Glasperlenspiel | Nie vergessen |
 | Blood in Your Eyes | Tove Lo | Blood in Your Eyes |
-| Fire | Sarah Engels | Fire |
+| Mistake No. 2 | ATC | Planet Pop |
+| Until | ATC | Planet Pop |
+| Thinking of You | ATC | Planet Pop |
 
-_Updated 2026-12-01 18:17 UTC_
+_Updated 2026-12-02 00:35 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
