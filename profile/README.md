@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Love at First Sight | Kylie Minogue | Fever |
-| Can’t Get You Out of My Head | Kylie | Fever |
-| No One Dies From Love | Tove Lo | Dirt Femme |
-| Somebody to Love | Kylie Minogue | Tension |
-| No One Dies From Love | Tove Lo | Dirt Femme |
+| Scream & Shout (radio edit) | will.i.am feat. Britney Spears | The Essential Britney Spears |
+| City Dreams (interlude) | The Midnight | Monsters |
+| Night Skies | The Midnight | Monsters |
+| Monsters | The Midnight feat. Jupiter Winter | Monsters |
+| Seventeen | The Midnight | Monsters |
 
-_Updated 2026-12-02 18:18 UTC_
+_Updated 2026-12-03 06:24 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
