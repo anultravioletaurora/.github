@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
+| YES GODDD | Slayyyter | WOR$T GIRL IN AMERICA |
+| Remedy | Leony | Somewhere in Between |
+| Disco at the Strip Club | Rêve | Saturn Return |
+| Can’t Get You Out of My Head | Kylie | Fever |
 | Scream & Shout (radio edit) | will.i.am feat. Britney Spears | The Essential Britney Spears |
-| City Dreams (interlude) | The Midnight | Monsters |
-| Night Skies | The Midnight | Monsters |
-| Monsters | The Midnight feat. Jupiter Winter | Monsters |
-| Seventeen | The Midnight | Monsters |
 
-_Updated 2026-12-03 06:24 UTC_
+_Updated 2026-12-03 12:21 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
