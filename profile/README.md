@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
+| Blood in Your Eyes | Tove Lo | Blood in Your Eyes |
+| Foolish Pleasure | The Knocks & Dragonette | Revelation |
+| Swimming Pool | Florrie | Swimming Pool |
+| LOVER | The Knocks & Dolores Forever | LOVER |
 | YES GODDD | Slayyyter | WOR$T GIRL IN AMERICA |
-| Remedy | Leony | Somewhere in Between |
-| Disco at the Strip Club | Rêve | Saturn Return |
-| Can’t Get You Out of My Head | Kylie | Fever |
-| Scream & Shout (radio edit) | will.i.am feat. Britney Spears | The Essential Britney Spears |
 
-_Updated 2026-12-03 12:21 UTC_
+_Updated 2026-12-03 18:15 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
