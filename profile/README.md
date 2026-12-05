@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Baby Don't Hurt Me | David Guetta, Anne-Marie, Coi Leray | SUPER UNHEALTHY (VOICENOTE EDITION) |
-| Swimming Pool | Florrie | Swimming Pool |
-| Baby Don't Hurt Me | David Guetta, Anne-Marie, Coi Leray | SUPER UNHEALTHY (VOICENOTE EDITION) |
+| I Love Hollywood! | Slayyyter | STARFUCKER |
 | YES GODDD | Slayyyter | WOR$T GIRL IN AMERICA |
-| Disco at the Strip Club | Rêve | Saturn Return |
+| LOVER | The Knocks & Dolores Forever | LOVER |
+| Blood in Your Eyes | Tove Lo | Blood in Your Eyes |
+| Around the World (La La La La La) | ATC | Planet Pop |
 
-_Updated 2026-12-04 18:13 UTC_
+_Updated 2026-12-05 00:27 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
