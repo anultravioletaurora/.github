@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
+| Your Type | Carly Rae Jepsen | E•MO•TION |
 | Hot Wet Delirious | Rebecca Black | Hot Wet Delirious |
 | Take On Me | Shannon Curtis | 80s kids |
 | My Go | Mimi Webb | Confessions |
 | Love at First Sight | Kylie Minogue | Fever |
-| Disco at the Strip Club | Rêve | Saturn Return |
 
-_Updated 2026-12-06 12:13 UTC_
+_Updated 2026-12-06 18:11 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
