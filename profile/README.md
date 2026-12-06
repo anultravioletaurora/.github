@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Monster in Paradise | GUNSHIP feat. Milkie Way, Dave Lombardo, Tyler Bates | UNICORN |
-| My Head & My Heart (Claptone remix) | Ava Max | My Head and My Heart (Claptone remix) |
-| I Love Hollywood! | Slayyyter | STARFUCKER |
-| YES GODDD | Slayyyter | WOR$T GIRL IN AMERICA |
-| LOVER | The Knocks & Dolores Forever | LOVER |
+| Hot Wet Delirious | Rebecca Black | Hot Wet Delirious |
+| Take On Me | Shannon Curtis | 80s kids |
+| My Go | Mimi Webb | Confessions |
+| Love at First Sight | Kylie Minogue | Fever |
+| Disco at the Strip Club | Rêve | Saturn Return |
 
-_Updated 2026-12-05 18:11 UTC_
+_Updated 2026-12-06 00:29 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
