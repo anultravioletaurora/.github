@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
+| My Head & My Heart (Claptone remix) | Ava Max | My Head and My Heart (Claptone remix) |
+| Flower in a Hurricane | Justice feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard | Flower in a Hurricane (From GTAVI) |
+| Monster in Paradise | GUNSHIP feat. Milkie Way, Dave Lombardo, Tyler Bates | UNICORN |
+| Flower in a Hurricane | Justice feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard | Flower in a Hurricane (From GTAVI) |
 | Your Type | Carly Rae Jepsen | E•MO•TION |
-| Hot Wet Delirious | Rebecca Black | Hot Wet Delirious |
-| Take On Me | Shannon Curtis | 80s kids |
-| My Go | Mimi Webb | Confessions |
-| Love at First Sight | Kylie Minogue | Fever |
 
-_Updated 2026-12-07 00:29 UTC_
+_Updated 2026-12-07 06:26 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
