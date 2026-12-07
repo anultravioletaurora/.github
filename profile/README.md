@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| My Head & My Heart (Claptone remix) | Ava Max | My Head and My Heart (Claptone remix) |
+| Nie vergessen (Alternative Remix) | Glasperlenspiel | Nie vergessen |
+| Disco at the Strip Club | Rêve | Saturn Return |
 | Flower in a Hurricane | Justice feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard | Flower in a Hurricane (From GTAVI) |
-| Monster in Paradise | GUNSHIP feat. Milkie Way, Dave Lombardo, Tyler Bates | UNICORN |
+| WHERE IS MY HUSBAND! | RAYE | THIS MUSIC MAY CONTAIN HOPE. |
 | Flower in a Hurricane | Justice feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard | Flower in a Hurricane (From GTAVI) |
-| Your Type | Carly Rae Jepsen | E•MO•TION |
 
-_Updated 2026-12-07 06:26 UTC_
+_Updated 2026-12-07 12:15 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
