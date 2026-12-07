@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
+| Blue (Da Ba Dee) (video edit) | Eiffel 65 | Blue (Da Ba Dee) |
+| Around the World (La La La La La) | ATC | Planet Pop |
+| Sad Girls (extended mix) | Bebe Rexha & David Guetta | Sad Girls |
 | Nie vergessen (Alternative Remix) | Glasperlenspiel | Nie vergessen |
 | Disco at the Strip Club | Rêve | Saturn Return |
-| Flower in a Hurricane | Justice feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard | Flower in a Hurricane (From GTAVI) |
-| WHERE IS MY HUSBAND! | RAYE | THIS MUSIC MAY CONTAIN HOPE. |
-| Flower in a Hurricane | Justice feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard | Flower in a Hurricane (From GTAVI) |
 
-_Updated 2026-12-07 12:15 UTC_
+_Updated 2026-12-07 18:13 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
