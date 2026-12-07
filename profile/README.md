@@ -31,7 +31,7 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 | My Go | Mimi Webb | Confessions |
 | Love at First Sight | Kylie Minogue | Fever |
 
-_Updated 2026-12-06 18:11 UTC_
+_Updated 2026-12-07 00:29 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
