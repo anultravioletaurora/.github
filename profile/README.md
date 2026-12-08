@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
+| Savannah Sun | Cosmic Cycler | 1-900-WEATHER |
+| California Rainfall | Cosmic Cycler | 1-900-WEATHER |
+| Weather You Can Call On | Cosmic Cycler | 1-900-WEATHER |
+| 1-900-WEATHER | Cosmic Cycler | 1-900-WEATHER |
 | Blue (Da Ba Dee) (video edit) | Eiffel 65 | Blue (Da Ba Dee) |
-| Around the World (La La La La La) | ATC | Planet Pop |
-| Sad Girls (extended mix) | Bebe Rexha & David Guetta | Sad Girls |
-| Nie vergessen (Alternative Remix) | Glasperlenspiel | Nie vergessen |
-| Disco at the Strip Club | Rêve | Saturn Return |
 
-_Updated 2026-12-08 12:15 UTC_
+_Updated 2026-12-08 18:13 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
