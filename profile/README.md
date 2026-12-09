@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Holding On | Leony | Somewhere in Between |
-| Remedy | Leony | Somewhere in Between |
-| I’m Good (Blue) | David Guetta & Bebe Rexha | Bebe |
-| Dracula (JENNIE remix) | Tame Impala with JENNIE | Dracula + Instrumental |
-| Ghost of You | Mimi Webb | Amelia |
+| Fluorescent Adolescent | Arctic Monkeys | Fluorescent Adolescent |
+| Taste Like Venom | GUNSHIP | UNICORN |
+| Blood in Your Eyes | Tove Lo | Blood in Your Eyes |
+| Take On Me | Shannon Curtis | 80s kids |
+| One Day | Bebe Rexha | DIRTY BLONDE |
 
-_Updated 2026-12-09 12:18 UTC_
+_Updated 2026-12-09 18:13 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
