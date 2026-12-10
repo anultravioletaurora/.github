@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Tidal Waves | Parade of Lights | Human Condition, Pt. 1 |
-| Tangerine | Glass Animals feat. Arlo Parks | Tangerine |
-| Touch | Parade of Lights | Human Condition, Pt. 1 |
-| Dance with Somebody | The Midnight | Dance With Somebody |
-| Circles | machineheart | In Your Dreams |
+| Flower in a Hurricane | Justice feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard | Flower in a Hurricane (From GTAVI) |
+| Growing Up Is Hard | Chelsea Cutler | Stellaria |
+| Sure and Certain | Jimmy Eat World | Sure and Certain |
+| Life Game | Casiopea | Make Up City |
+| Ripple Dance | Casiopea | Make Up City |
 
-_Updated 2026-12-10 12:18 UTC_
+_Updated 2026-12-10 18:14 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
