@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| My Head & My Heart (Claptone remix) | Ava Max | My Head and My Heart (Claptone remix) |
-| Remedy | Leony | Somewhere in Between |
-| Taste Like Venom | GUNSHIP | UNICORN |
-| Fluorescent Adolescent | Arctic Monkeys | Fluorescent Adolescent |
-| Fluorescent Adolescent | Arctic Monkeys | Fluorescent Adolescent |
+| Tidal Waves | Parade of Lights | Human Condition, Pt. 1 |
+| Tangerine | Glass Animals feat. Arlo Parks | Tangerine |
+| Touch | Parade of Lights | Human Condition, Pt. 1 |
+| Dance with Somebody | The Midnight | Dance With Somebody |
+| Circles | machineheart | In Your Dreams |
 
-_Updated 2026-12-10 00:30 UTC_
+_Updated 2026-12-10 06:22 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
