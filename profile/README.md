@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Fluorescent Adolescent | Arctic Monkeys | Fluorescent Adolescent |
+| My Head & My Heart (Claptone remix) | Ava Max | My Head and My Heart (Claptone remix) |
+| Remedy | Leony | Somewhere in Between |
 | Taste Like Venom | GUNSHIP | UNICORN |
-| Blood in Your Eyes | Tove Lo | Blood in Your Eyes |
-| Take On Me | Shannon Curtis | 80s kids |
-| One Day | Bebe Rexha | DIRTY BLONDE |
+| Fluorescent Adolescent | Arctic Monkeys | Fluorescent Adolescent |
+| Fluorescent Adolescent | Arctic Monkeys | Fluorescent Adolescent |
 
-_Updated 2026-12-09 18:13 UTC_
+_Updated 2026-12-10 00:30 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
