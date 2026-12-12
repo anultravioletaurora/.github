@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| In The Dark | Purple Disco Machine & Sophie and the Giants | Exotica |
-| Chemicals | Oliver feat. MNDR | Full Circle |
-| Fool for You | Jafunk, Nic Hanson & NanaBcool | Fool for You |
-| Training Season (extended) | Dua Lipa | Training Season |
-| Experience | Victoria Monét with Khalid & SG Lewis | Experience |
+| Top Down | Geowulf | Top Down |
+| Two Way Street (Aeroplane remix) | Kimbra | Two Way Street |
+| No One Dies From Love (extended) | Tove Lo | Dirt Femme |
+| Turn Off the Lights | Ava Max | Diamonds & Dancefloors |
+| Dirty on the Dancefloor | Stefania & HUTS | Dirty on the Dancefloor |
 
-_Updated 2026-12-11 00:31 UTC_
+_Updated 2026-12-12 14:19 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
