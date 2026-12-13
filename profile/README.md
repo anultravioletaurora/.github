@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Top Down | Geowulf | Top Down |
 | Two Way Street (Aeroplane remix) | Kimbra | Two Way Street |
-| No One Dies From Love (extended) | Tove Lo | Dirt Femme |
-| Turn Off the Lights | Ava Max | Diamonds & Dancefloors |
-| Dirty on the Dancefloor | Stefania & HUTS | Dirty on the Dancefloor |
+| Top Down | Geowulf | Top Down |
+| Hollywood | Cherry Pools | Less Religion More Sex |
+| Remedy | Leony | Somewhere in Between |
+| Sound & Light | Alison Goldfrapp | Flux |
 
-_Updated 2026-12-12 14:19 UTC_
+_Updated 2026-12-13 07:24 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
