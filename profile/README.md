@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Two Way Street (Aeroplane remix) | Kimbra | Two Way Street |
-| Top Down | Geowulf | Top Down |
-| Hollywood | Cherry Pools | Less Religion More Sex |
-| Remedy | Leony | Somewhere in Between |
-| Sound & Light | Alison Goldfrapp | Flux |
+| Stay and Defend | Wolf Gang | Suego Faults |
+| On Your Side (feat. Soren Bryce) | Penguin Prison & Soren Bryce | Turn It Up |
+| Don’t Stop (Color on the Walls) | Foster the People | Torches |
+| Avalanche | WALK THE MOON | Talking Is Hard |
+| Polish Girl | Neon Indian | Era Extraña |
 
-_Updated 2026-12-13 07:24 UTC_
+_Updated 2026-12-14 03:33 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
