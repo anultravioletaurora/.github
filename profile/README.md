@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Stay and Defend | Wolf Gang | Suego Faults |
-| On Your Side (feat. Soren Bryce) | Penguin Prison & Soren Bryce | Turn It Up |
-| Don’t Stop (Color on the Walls) | Foster the People | Torches |
-| Avalanche | WALK THE MOON | Talking Is Hard |
-| Polish Girl | Neon Indian | Era Extraña |
+| WHATCHU KNO ABOUT ME | GloRilla feat. Sexyy Red | GLORIOUS |
+| TEEN ANGST | INJI | SUPERLAME |
+| WHATCHU KNO ABOUT ME | GloRilla feat. Sexyy Red | GLORIOUS |
+| WHATCHU KNO ABOUT ME | GloRilla feat. Sexyy Red | GLORIOUS |
+| BEAT UP CHANEL$ | Slayyyter | BEAT UP CHANEL$ |
 
-_Updated 2026-12-14 03:33 UTC_
+_Updated 2026-12-15 01:07 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
