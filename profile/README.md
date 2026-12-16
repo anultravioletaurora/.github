@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| WHATCHU KNO ABOUT ME | GloRilla feat. Sexyy Red | GLORIOUS |
 | TEEN ANGST | INJI | SUPERLAME |
-| WHATCHU KNO ABOUT ME | GloRilla feat. Sexyy Red | GLORIOUS |
-| WHATCHU KNO ABOUT ME | GloRilla feat. Sexyy Red | GLORIOUS |
-| BEAT UP CHANEL$ | Slayyyter | BEAT UP CHANEL$ |
+| I Wanna Go | Britney Spears | Femme Fatale |
+| yes baby | Madison Beer | yes baby |
+| Houdini | Dua Lipa | Houdini |
+| Aquamarine | Addison Rae | Aquamarine |
 
-_Updated 2026-12-15 01:07 UTC_
+_Updated 2026-12-16 02:05 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
