@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
+| Friction | The Midnight | Syndicate (Deluxe) |
+| Runaways | The Midnight | Syndicate (Deluxe) |
+| Friction | The Midnight | Syndicate (Deluxe) |
 | Mantra | JENNIE | Mantra |
 | TEEN ANGST | INJI | SUPERLAME |
-| Feel the Way I Want | Caroline Rose | Feel the Way I Want |
-| Lifestyle | LISA | Alter Ego |
-| Lifestyle | LISA | Alter Ego |
 
-_Updated 2026-12-16 23:53 UTC_
+_Updated 2026-12-17 05:20 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
