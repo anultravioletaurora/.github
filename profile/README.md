@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Friction | The Midnight | Syndicate (Deluxe) |
-| Runaways | The Midnight | Syndicate (Deluxe) |
-| Friction | The Midnight | Syndicate (Deluxe) |
-| Mantra | JENNIE | Mantra |
-| TEEN ANGST | INJI | SUPERLAME |
+| edamame | bbno$ feat. Rich Brian | edamame |
+| My Head & My Heart (Claptone remix) | Ava Max | My Head and My Heart (Claptone remix) |
+| Getaway (Koven remix) | Koven | Retrospective |
+| Love at First Sight | Kylie Minogue | Fever |
+| Disco at the Strip Club | Rêve | Saturn Return |
 
-_Updated 2026-12-17 05:20 UTC_
+_Updated 2026-12-17 21:54 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
