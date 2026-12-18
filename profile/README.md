@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
+| I’ll Break My Heart Again | Mimi Webb | I’ll Break My Heart Again |
+| The Woman That Loves You | Japanese Breakfast | Psychopomp |
+| TAKE IT EASY | Lights | A6 |
+| swordsman | Night Tapes | portals//polarities |
 | edamame | bbno$ feat. Rich Brian | edamame |
-| My Head & My Heart (Claptone remix) | Ava Max | My Head and My Heart (Claptone remix) |
-| Getaway (Koven remix) | Koven | Retrospective |
-| Love at First Sight | Kylie Minogue | Fever |
-| Disco at the Strip Club | Rêve | Saturn Return |
 
-_Updated 2026-12-17 21:54 UTC_
+_Updated 2026-12-18 04:47 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
