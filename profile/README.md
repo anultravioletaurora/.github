@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| I’ll Break My Heart Again | Mimi Webb | I’ll Break My Heart Again |
-| The Woman That Loves You | Japanese Breakfast | Psychopomp |
-| TAKE IT EASY | Lights | A6 |
-| swordsman | Night Tapes | portals//polarities |
-| edamame | bbno$ feat. Rich Brian | edamame |
+| Light Up | Koven | Butterfly Effect |
+| Butterfly Effect | Koven | Butterfly Effect |
+| Go Easy | Dua Lipa | Go Easy |
+| Overthinking | Mabel × 24kGoldn | About Last Night… |
+| TEEN ANGST | INJI | SUPERLAME |
 
-_Updated 2026-12-18 12:19 UTC_
+_Updated 2026-12-18 21:45 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
