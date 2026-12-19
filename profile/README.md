@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Free Yourself | Jessie Ware | That! Feels Good! |
-| That! Feels Good! | Jessie Ware | That! Feels Good! |
-| swordsman | Night Tapes | Night Tapes on Audiotree Live |
-| swordsman | Night Tapes | portals//polarities |
-| Stop Desire | Tegan and Sara | Love You to Death |
+| Orbit | Good Kid | Good Kid 3 |
+| First Rate Town | Good Kid | Good Kid 3 |
+| Osmosis | Good Kid | Good Kid 3 |
+| Mimi's Delivery Service | Good Kid | Good Kid 3 |
+| Eyes Of The World > | Grateful Dead | 76-06-28 - Auditorium Theatre |
 
-_Updated 2026-12-19 11:44 UTC_
+_Updated 2026-12-19 21:02 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
