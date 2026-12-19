@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Light Up | Koven | Butterfly Effect |
-| Butterfly Effect | Koven | Butterfly Effect |
-| Go Easy | Dua Lipa | Go Easy |
-| Overthinking | Mabel × 24kGoldn | About Last Night… |
-| TEEN ANGST | INJI | SUPERLAME |
+| Free Yourself | Jessie Ware | That! Feels Good! |
+| That! Feels Good! | Jessie Ware | That! Feels Good! |
+| swordsman | Night Tapes | Night Tapes on Audiotree Live |
+| swordsman | Night Tapes | portals//polarities |
+| Stop Desire | Tegan and Sara | Love You to Death |
 
-_Updated 2026-12-18 21:45 UTC_
+_Updated 2026-12-19 04:38 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
