@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Panama | Van Halen | 1984 |
-| Don’t Take the Money | Bleachers | Don’t Take the Money |
-| Secondhand (Neon Remix) | Starletta | Secondhand (Neon Remix) |
-| Secondhand (Neon Remix) | Starletta | Secondhand (Neon Remix) |
-| Panama | Van Halen | 1984 |
+| Move | BANKS | Off With Her Head |
+| Oxygen | INNA | Champagne Problems #DQH2 |
+| Two Way Street (Aeroplane remix) | Kimbra | Two Way Street |
+| No One Dies From Love (extended) | Tove Lo | Dirt Femme |
+| Turn Off the Lights | Ava Max | Diamonds & Dancefloors |
 
-_Updated 2026-12-20 11:51 UTC_
+_Updated 2026-12-20 17:04 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
