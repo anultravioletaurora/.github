@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
+| Panama | Van Halen | 1984 |
+| Don’t Take the Money | Bleachers | Don’t Take the Money |
+| Secondhand (Neon Remix) | Starletta | Secondhand (Neon Remix) |
 | Secondhand (Neon Remix) | Starletta | Secondhand (Neon Remix) |
 | Panama | Van Halen | 1984 |
-| Orbit | Good Kid | Good Kid 3 |
-| First Rate Town | Good Kid | Good Kid 3 |
-| Osmosis | Good Kid | Good Kid 3 |
 
-_Updated 2026-12-20 04:27 UTC_
+_Updated 2026-12-20 11:51 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
