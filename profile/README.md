@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Move | BANKS | Off With Her Head |
-| Oxygen | INNA | Champagne Problems #DQH2 |
-| Two Way Street (Aeroplane remix) | Kimbra | Two Way Street |
-| No One Dies From Love (extended) | Tove Lo | Dirt Femme |
-| Turn Off the Lights | Ava Max | Diamonds & Dancefloors |
+| R U Mine | D.O.D, MALARKEY & Marlo Rex | Everything, Briefly |
+| NICE TO MEET YA | INJI feat. Flyana Boss | WE GOOD |
+| MADELINE | INJI | LFG |
+| Taste Like Venom | GUNSHIP | UNICORN |
+| Jerk | Sita | Happy |
 
-_Updated 2026-12-20 17:04 UTC_
+_Updated 2026-12-20 21:19 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
