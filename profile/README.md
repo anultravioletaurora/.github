@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| R U Mine | D.O.D, MALARKEY & Marlo Rex | Everything, Briefly |
-| NICE TO MEET YA | INJI feat. Flyana Boss | WE GOOD |
-| MADELINE | INJI | LFG |
-| Taste Like Venom | GUNSHIP | UNICORN |
-| Jerk | Sita | Happy |
+| Move | BANKS | Off With Her Head |
+| Move | BANKS | Off With Her Head |
+| No One Dies From Love (extended) | Tove Lo | Dirt Femme |
+| Salt in the Wound | NERIAH | Salt in the Wound |
+| Run Away With Me | Carly Rae Jepsen | E•MO•TION |
 
-_Updated 2026-12-20 21:19 UTC_
+_Updated 2026-12-21 04:53 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
