@@ -26,12 +26,12 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 | Track | Artist | Album |
 |-------|--------|-------|
 | Don’t Get Mad Get Famous | Bonnie McKee feat. Sophie Powers | Hot City |
-| Go Easy | Dua Lipa | Go Easy |
-| Growing Up Is Hard | Chelsea Cutler | Stellaria |
-| Getaway (Koven remix) | Koven | Retrospective |
-| Disco at the Strip Club | Rêve | Saturn Return |
+| Two‐Lane Blacktop | Rob Zombie | Past, Present & Future |
+| TEEN ANGST | INJI | SUPERLAME |
+| Fire | Sarah Engels | Fire |
+| Don’t Get Mad Get Famous | Bonnie McKee feat. Sophie Powers | Hot City |
 
-_Updated 2026-12-22 00:16 UTC_
+_Updated 2026-12-22 13:44 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
