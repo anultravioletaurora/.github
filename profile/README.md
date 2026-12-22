@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Eyes Of The World > | Grateful Dead | 76-06-28 - Auditorium Theatre |
-| No One Dies From Love (extended) | Tove Lo | Dirt Femme |
-| ALL I WANNA DO | INJI | LFG |
-| ALL I WANNA DO | INJI | LFG |
-| Contaminated | BANKS | III |
+| Don’t Get Mad Get Famous | Bonnie McKee feat. Sophie Powers | Hot City |
+| Go Easy | Dua Lipa | Go Easy |
+| Growing Up Is Hard | Chelsea Cutler | Stellaria |
+| Getaway (Koven remix) | Koven | Retrospective |
+| Disco at the Strip Club | Rêve | Saturn Return |
 
-_Updated 2026-12-21 14:43 UTC_
+_Updated 2026-12-22 00:16 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
