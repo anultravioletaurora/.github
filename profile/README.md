@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
+| Nie vergessen (Alternative Remix) | Glasperlenspiel | Nie vergessen |
 | Don’t Get Mad Get Famous | Bonnie McKee feat. Sophie Powers | Hot City |
 | Two‐Lane Blacktop | Rob Zombie | Past, Present & Future |
 | TEEN ANGST | INJI | SUPERLAME |
 | Fire | Sarah Engels | Fire |
-| Don’t Get Mad Get Famous | Bonnie McKee feat. Sophie Powers | Hot City |
 
-_Updated 2026-12-22 13:44 UTC_
+_Updated 2026-12-22 22:52 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
