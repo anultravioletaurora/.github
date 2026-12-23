@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Way Up | Conro & Nevve | Level Days |
-| Chocolate | The 1975 | Music for Cars |
-| Lights (single version) | Ellie Goulding | Lights |
-| I am not a woman, I’m a god (Hot Chip remix) | Halsey | I am not a woman, I’m a god (remixes) |
-| I am not a woman, I’m a god (Hot Chip remix) | Halsey | I am not a woman, I’m a god (remixes) |
+| Vertigo | U2 | How to Dismantle an Atomic Bomb |
+| Chemicals | Oliver feat. MNDR | Full Circle |
+| Dean Town | Vulfpeck | The Beautiful Game |
+| Animal Spirits | Vulfpeck | The Beautiful Game |
+| Fire | Sarah Engels | Fire |
 
-_Updated 2026-12-23 13:26 UTC_
+_Updated 2026-12-23 22:43 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
