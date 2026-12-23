@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Nie vergessen (Alternative Remix) | Glasperlenspiel | Nie vergessen |
-| Don’t Get Mad Get Famous | Bonnie McKee feat. Sophie Powers | Hot City |
-| Two‐Lane Blacktop | Rob Zombie | Past, Present & Future |
-| TEEN ANGST | INJI | SUPERLAME |
-| Fire | Sarah Engels | Fire |
+| Way Up | Conro & Nevve | Level Days |
+| Chocolate | The 1975 | Music for Cars |
+| Lights (single version) | Ellie Goulding | Lights |
+| I am not a woman, I’m a god (Hot Chip remix) | Halsey | I am not a woman, I’m a god (remixes) |
+| I am not a woman, I’m a god (Hot Chip remix) | Halsey | I am not a woman, I’m a god (remixes) |
 
-_Updated 2026-12-23 05:31 UTC_
+_Updated 2026-12-23 13:26 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
