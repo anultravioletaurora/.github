@@ -5,7 +5,7 @@
 ### Jellify
 [<img alt="Jellify Banner Image" src="https://github.com/Jellify-Music/App/blob/main/assets/transparent-banner.png" width="200" height="100" />](https://github.com/Jellify-Music)
 
-_A free and open source music player for [Jellyfin](https://jellyfin.org), built with React Native and TypeScript. Available on iOS and Android and designed to feel right at home alongside apps from the big guys - all at no cost. Supports offline playback, gapless audio, Instant Mixes, and more!_
+_A free and open source music player for [Jellyfin](https://jellyfin.org) built with Nitro UI. Available on iOS and Android and designed to feel right at home alongside apps from the big guys - all at no cost. Supports offline playback, gapless audio, Instant Mixes, and more!_
 
 [![App Store](https://img.shields.io/badge/App_Store-0D96F6?logo=apple&logoColor=white&style=flat-square)](https://apps.apple.com/us/app/jellify/id6736884612) [![Play Store](https://img.shields.io/badge/Play_Store-414141?logo=google-play&logoColor=white&style=flat-square)](https://play.google.com/store/apps/details?id=com.cosmonautical.jellify) [![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white&style=flat-square)](https://discord.gg/yf8fBatktn) [![Stars](https://img.shields.io/github/stars/Jellify-Music/App?style=flat-square&color=indigo&label=Stars)](https://github.com/Jellify-Music/App/stargazers)
 
