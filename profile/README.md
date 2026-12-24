@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Nie vergessen (Alternative Remix) | Glasperlenspiel | Nie vergessen |
-| Ordinary Day | Alison Goldfrapp | Flux |
-| Magma | Alison Goldfrapp | Flux |
-| Sound & Light | Alison Goldfrapp | Flux |
-| Call on Me | RAYE | Call on Me |
+| I’m Good (Blue) | David Guetta & Bebe Rexha | Bebe |
+| Miracle Man | Bebe Rexha | Bebe |
+| Love at First Sight | Kylie Minogue | Fever |
+| Never One Thing | May Erlewine | Mother Lion |
+| anybody like you | GAYLE | Observing Chaos |
 
-_Updated 2026-12-24 05:36 UTC_
+_Updated 2026-12-24 22:37 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
