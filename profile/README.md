@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Vertigo | U2 | How to Dismantle an Atomic Bomb |
-| Chemicals | Oliver feat. MNDR | Full Circle |
-| Dean Town | Vulfpeck | The Beautiful Game |
-| Animal Spirits | Vulfpeck | The Beautiful Game |
-| Fire | Sarah Engels | Fire |
+| Nie vergessen (Alternative Remix) | Glasperlenspiel | Nie vergessen |
+| Ordinary Day | Alison Goldfrapp | Flux |
+| Magma | Alison Goldfrapp | Flux |
+| Sound & Light | Alison Goldfrapp | Flux |
+| Call on Me | RAYE | Call on Me |
 
-_Updated 2026-12-23 22:43 UTC_
+_Updated 2026-12-24 05:36 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
