@@ -26,12 +26,12 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 | Track | Artist | Album |
 |-------|--------|-------|
 | I’m Good (Blue) | David Guetta & Bebe Rexha | Bebe |
-| Miracle Man | Bebe Rexha | Bebe |
-| Love at First Sight | Kylie Minogue | Fever |
-| Never One Thing | May Erlewine | Mother Lion |
-| anybody like you | GAYLE | Observing Chaos |
+| Murder on the Dancefloor | Sophie Ellis‐Bextor | Read My Lips |
+| Overthinking | Mabel × 24kGoldn | About Last Night… |
+| Jason | The Midnight feat. Nikki Flores | Endless Summer |
+| Disco at the Strip Club | Rêve | Saturn Return |
 
-_Updated 2026-12-24 22:37 UTC_
+_Updated 2026-12-25 05:23 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
