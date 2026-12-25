@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
+| Monster in Paradise | GUNSHIP feat. Milkie Way, Dave Lombardo, Tyler Bates | UNICORN |
+| Miles to Go | Kaskade & Ella Vos | Miles to Go |
 | Beyond Memory | NINA | Sleepwalking |
 | Two‐Lane Blacktop | Rob Zombie | Past, Present & Future |
 | Monster in Paradise | GUNSHIP feat. Milkie Way, Dave Lombardo, Tyler Bates | UNICORN |
-| I am not a woman, I’m a god (Hot Chip remix) | Halsey | I am not a woman, I’m a god (remixes) |
-| Taste Like Venom | GUNSHIP | UNICORN |
 
-_Updated 2026-12-25 13:24 UTC_
+_Updated 2026-12-25 22:38 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
