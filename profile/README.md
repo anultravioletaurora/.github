@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Monster in Paradise | GUNSHIP feat. Milkie Way, Dave Lombardo, Tyler Bates | UNICORN |
-| Miles to Go | Kaskade & Ella Vos | Miles to Go |
-| Beyond Memory | NINA | Sleepwalking |
-| Two‐Lane Blacktop | Rob Zombie | Past, Present & Future |
-| Monster in Paradise | GUNSHIP feat. Milkie Way, Dave Lombardo, Tyler Bates | UNICORN |
+| Slow Song | The Knocks with Dragonette | HISTORY |
+| Bodies | The Knocks & MUNA | HISTORY |
+| Antibodies | Tensnake feat. Cara Melin | L.A. |
+| Icy | Kim Petras | Clarity |
+| Bad At Letting Go (feat. MUNA) | Leland | Bad At Letting Go (feat. Muna) |
 
-_Updated 2026-12-25 22:38 UTC_
+_Updated 2026-12-26 05:19 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
