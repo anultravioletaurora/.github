@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Flower in a Hurricane | Justice feat. Tame Impala, SZA & King Gizzard & the Lizard Wizard | Flower in a Hurricane (From GTAVI) |
-| Flower in a Hurricane | Justice feat. Tame Impala, SZA & King Gizzard & the Lizard Wizard | Flower in a Hurricane (From GTAVI) |
-| Slow Song | The Knocks with Dragonette | HISTORY |
-| Bodies | The Knocks & MUNA | HISTORY |
-| Antibodies | Tensnake feat. Cara Melin | L.A. |
+| Fire | Sarah Engels | Fire |
+| Nie vergessen (Alternative Remix) | Glasperlenspiel | Nie vergessen |
+| Friday I’m in Love | The Cure | Wish |
+| I’m Good (Blue) | Bebe Rexha | Bebe |
+| My Head & My Heart (Claptone remix) | Ava Max | My Head and My Heart (Claptone remix) |
 
-_Updated 2026-12-26 12:42 UTC_
+_Updated 2026-12-26 21:34 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
