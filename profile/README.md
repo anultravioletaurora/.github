@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Fire | Sarah Engels | Fire |
-| Nie vergessen (Alternative Remix) | Glasperlenspiel | Nie vergessen |
-| Friday I’m in Love | The Cure | Wish |
-| I’m Good (Blue) | Bebe Rexha | Bebe |
-| My Head & My Heart (Claptone remix) | Ava Max | My Head and My Heart (Claptone remix) |
+| Two‐Lane Blacktop | Rob Zombie | Past, Present & Future |
+| Monster in Paradise | GUNSHIP feat. Milkie Way, Dave Lombardo, Tyler Bates | UNICORN |
+| Flower in a Hurricane | Justice feat. Tame Impala, SZA & King Gizzard & the Lizard Wizard | Flower in a Hurricane (From GTAVI) |
+| Tongue | Rêve | Saturn Return |
+| Sad Girls | Bebe Rexha feat. David Guetta | DIRTY BLONDE |
 
-_Updated 2026-12-26 21:34 UTC_
+_Updated 2026-12-27 05:06 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
