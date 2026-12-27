@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Two‐Lane Blacktop | Rob Zombie | Past, Present & Future |
-| Monster in Paradise | GUNSHIP feat. Milkie Way, Dave Lombardo, Tyler Bates | UNICORN |
-| Flower in a Hurricane | Justice feat. Tame Impala, SZA & King Gizzard & the Lizard Wizard | Flower in a Hurricane (From GTAVI) |
-| Tongue | Rêve | Saturn Return |
-| Sad Girls | Bebe Rexha feat. David Guetta | DIRTY BLONDE |
+| Heaven Is a Place in My Head | Bad Suns | Apocalypse Whenever |
+| Something Familiar | MAY‐A | ANALYSIS PARALYSIS |
+| My Head & My Heart (Claptone remix) | Ava Max | My Head and My Heart (Claptone remix) |
+| Death of Love | Sophie Ellis‐Bextor | Familia |
+| 24 Hours | Sky Ferreira | Night Time, My Time |
 
-_Updated 2026-12-27 12:54 UTC_
+_Updated 2026-12-27 21:59 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
