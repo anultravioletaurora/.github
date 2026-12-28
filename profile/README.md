@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Monster in Paradise | GUNSHIP feat. Milkie Way, Dave Lombardo, Tyler Bates | UNICORN |
-| Rogues (live SIR) | Incubus | Look Alive |
-| Alive and Amplified | The Mooney Suzuki | Alive & Amplified |
-| Eighteen | Dive In | Eighteen EP |
-| California | CHVRCHES | Screen Violence |
+| Sanctuary | The Midnight | Syndicate (Deluxe) |
+| Love Is an Ocean | The Midnight | Syndicate (Deluxe) |
+| Melody Go Round | Tanda | MF DOOM X TATSURO YAMASHITA |
+| Taste Like Venom | GUNSHIP | UNICORN |
+| Blood in Your Eyes | Tove Lo | Blood in Your Eyes |
 
-_Updated 2026-12-28 15:59 UTC_
+_Updated 2026-12-28 18:11 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
