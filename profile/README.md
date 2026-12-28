@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
+| Eighteen | Dive In | Eighteen EP |
+| California | CHVRCHES | Screen Violence |
+| Mess In My Head | RYLY | Mess In My Head |
 | Heaven Is a Place in My Head | Bad Suns | Apocalypse Whenever |
 | Something Familiar | MAY‐A | ANALYSIS PARALYSIS |
-| My Head & My Heart (Claptone remix) | Ava Max | My Head and My Heart (Claptone remix) |
-| Death of Love | Sophie Ellis‐Bextor | Familia |
-| 24 Hours | Sky Ferreira | Night Time, My Time |
 
-_Updated 2026-12-27 21:59 UTC_
+_Updated 2026-12-28 05:39 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
