@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| SignaL | toconoma | Island |
-| Open World | toconoma | Island |
-| Quest4 | toconoma | Island |
-| Futurez | toconoma | Island |
-| Back to the Futurez | toconoma | Island |
+| Ride | Jessie Ware | Automatic |
+| Little Lies | Fleetwood Mac | Tango in the Night |
+| Graffiti | CHVRCHES | Love Is Dead |
+| Illegal | PinkPantheress | Fancy That |
+| Wait a Minute! | WILLOW | ARDIPITHECUS |
 
-_Updated 2026-12-29 12:13 UTC_
+_Updated 2026-12-29 18:11 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
