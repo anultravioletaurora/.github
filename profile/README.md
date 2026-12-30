@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Escapism. | RAYE ft. 070 Shake | My 21st Century Blues. |
-| Boom Clap | Charli XCX | SUCKER |
-| Blood in Your Eyes | Tove Lo | Blood in Your Eyes |
-| PARTIES IN LA | XKYLAR | PARTIES IN LA |
-| Maneater | Nelly Furtado | Loose |
+| Me, Myself and The Night | Alan Walker | Me, Myself and The Night |
+| WHERE ARE YOU TONIGHT | Gryffin & ZOHARA | PULSE |
+| Everytime We Touch | Cascada | Platinum |
+| Open World | toconoma | Island |
+| Quest4 | toconoma | Island |
 
-_Updated 2026-12-30 12:13 UTC_
+_Updated 2026-12-30 18:11 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
