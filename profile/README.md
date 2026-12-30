@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| 24/7 | LINA | Melodrama |
-| Remedy | Leony | Remedy (Sigma remix) |
-| Stay the Night | Last Heroes & Dyson | Atmosphere |
-| swordsman | Night Tapes | portals//polarities |
-| Around the World (La La La La La) | ATC | Planet Pop |
+| Escapism. | RAYE ft. 070 Shake | My 21st Century Blues. |
+| Boom Clap | Charli XCX | SUCKER |
+| Blood in Your Eyes | Tove Lo | Blood in Your Eyes |
+| PARTIES IN LA | XKYLAR | PARTIES IN LA |
+| Maneater | Nelly Furtado | Loose |
 
-_Updated 2026-12-30 00:25 UTC_
+_Updated 2026-12-30 06:16 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
