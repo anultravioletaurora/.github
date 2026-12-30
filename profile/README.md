@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Ride | Jessie Ware | Automatic |
-| Little Lies | Fleetwood Mac | Tango in the Night |
-| Graffiti | CHVRCHES | Love Is Dead |
-| Illegal | PinkPantheress | Fancy That |
-| Wait a Minute! | WILLOW | ARDIPITHECUS |
+| 24/7 | LINA | Melodrama |
+| Remedy | Leony | Remedy (Sigma remix) |
+| Stay the Night | Last Heroes & Dyson | Atmosphere |
+| swordsman | Night Tapes | portals//polarities |
+| Around the World (La La La La La) | ATC | Planet Pop |
 
-_Updated 2026-12-29 18:11 UTC_
+_Updated 2026-12-30 00:25 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
