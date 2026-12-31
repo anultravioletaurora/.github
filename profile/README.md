@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
+| When You Grow Up, Your Heart Dies | GUNSHIP | When You Grow Up, Your Heart Dies |
+| Perfect Day | Cascada | Perfect Day |
+| I’m Glad (Paul Oakenfold Perfecto remix) | Jennifer Lopez | This Is Me…Then (20th Anniversary Edition) |
 | I’m Glad (Paul Oakenfold Perfecto remix) | Jennifer Lopez | This Is Me…Then (20th Anniversary Edition) |
 | Million Dollar Baby (TELYKast remix) | Ava Max | Million Dollar Baby (TELYKast remix) |
-| Tell Me | Sonny Fodera & Clementine Douglas | can we do it all again? |
-| How Long (Kaskade’s ICE mix) | Kaskade & Inpetto with Late Night Alumni | Fire & Ice |
-| Everytime (Valentin remix) | Britney Spears | Everytime |
 
-_Updated 2026-12-31 12:13 UTC_
+_Updated 2026-12-31 18:11 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
