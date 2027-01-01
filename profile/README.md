@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Hot Wet Delirious | Rebecca Black | Age of the Exhibitionist |
-| TRUST! | Rebecca Black | SALVATION |
-| If I’m Dancing | Britney Spears | Glory |
-| FREAKEE | REYSHA RAMI | FREAKEE |
-| Slut Pop Reprise | Kim Petras | Slut Pop Miami |
+| Get Outta My Way | Kylie Minogue | Aphrodite |
+| Tongue | Rêve | Saturn Return |
+| Lonely | Fcukers | Ö.2 |
+| Lonely | Fcukers | Ö.2 |
+| Coldhearted | android52 feat. nayuta | Coldhearted |
 
-_Updated 2027-01-01 00:28 UTC_
+_Updated 2027-01-01 06:17 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
