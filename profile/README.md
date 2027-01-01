@@ -31,7 +31,7 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 | Lonely | Fcukers | Ö.2 |
 | Coldhearted | android52 feat. nayuta | Coldhearted |
 
-_Updated 2027-01-01 06:17 UTC_
+_Updated 2027-01-01 12:13 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
