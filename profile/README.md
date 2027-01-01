@@ -26,12 +26,12 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 | Track | Artist | Album |
 |-------|--------|-------|
 | Get Outta My Way | Kylie Minogue | Aphrodite |
+| Get Outta My Way | Kylie Minogue | Aphrodite |
 | Tongue | Rêve | Saturn Return |
 | Lonely | Fcukers | Ö.2 |
 | Lonely | Fcukers | Ö.2 |
-| Coldhearted | android52 feat. nayuta | Coldhearted |
 
-_Updated 2027-01-01 12:13 UTC_
+_Updated 2027-01-01 18:10 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
