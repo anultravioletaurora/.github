@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
+| Tongue | Rêve | Saturn Return |
+| Sad Girls | Bebe Rexha feat. David Guetta | DIRTY BLONDE |
 | Get Outta My Way | Kylie Minogue | Aphrodite |
 | Get Outta My Way | Kylie Minogue | Aphrodite |
 | Tongue | Rêve | Saturn Return |
-| Lonely | Fcukers | Ö.2 |
-| Lonely | Fcukers | Ö.2 |
 
-_Updated 2027-01-01 18:10 UTC_
+_Updated 2027-01-02 00:23 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
