@@ -31,7 +31,7 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 | Get Outta My Way | Kylie Minogue | Aphrodite |
 | Tongue | Rêve | Saturn Return |
 
-_Updated 2027-01-02 06:14 UTC_
+_Updated 2027-01-02 12:12 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
