@@ -25,13 +25,13 @@ _A high-performance audio player library for React Native, powered by [Nitro Mod
 <!-- LISTENBRAINZ:START -->
 | Track | Artist | Album |
 |-------|--------|-------|
-| Tongue | Rêve | Saturn Return |
-| Sad Girls | Bebe Rexha feat. David Guetta | DIRTY BLONDE |
-| Get Outta My Way | Kylie Minogue | Aphrodite |
-| Get Outta My Way | Kylie Minogue | Aphrodite |
-| Tongue | Rêve | Saturn Return |
+| Batshit (Denis First & Reznikov remix) | Sofi Tukker | Batshit (The Remixes) |
+| Purrr | Slayyyter | STARFUCKER |
+| Crazy | Alexandra Stan | Saxobeats |
+| Butt Slutt | Kim Petras | Slut Pop Miami |
+| Butt Slutt | Kim Petras | Slut Pop Miami |
 
-_Updated 2027-01-02 12:12 UTC_
+_Updated 2027-01-02 18:09 UTC_
 <!-- LISTENBRAINZ:END -->
 
 _Powered by [Listenbrainz](https://listenbrainz.org/user/anultravioletaurora)_
